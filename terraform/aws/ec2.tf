@@ -2,7 +2,7 @@ resource "aws_instance" "web_host" {
   # ec2 have plain text secrets in user data
   ami           = "${var.ami}"
   instance_type = "t2.nano"
-
+#testing###########
   vpc_security_group_ids = [
   "${aws_security_group.web-node.id}"]
   subnet_id = "${aws_subnet.web_subnet.id}"
@@ -301,6 +301,13 @@ output "public_subnet" {
   description = "The ID of the Public subnet"
   value       = aws_subnet.web_subnet.id
 }
+
+
+
+
+
+
+
 
 output "public_subnet2" {
   description = "The ID of the Public subnet"
